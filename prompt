@@ -1,0 +1,372 @@
+# Build a Premium Personal Developer Portfolio for Ashish Parmar
+
+I want you to build a complete, modern, premium-quality personal portfolio website using my attached LaTeX resume as the single source of truth for my professional information.
+
+Do not simply convert my resume into a webpage. Design a visually impressive, interactive developer portfolio that showcases my professional experience, technical skills, projects, and achievements.
+
+## 1. Technology Stack
+
+If starting from an empty project, use:
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Framer Motion for animations
+- Lucide React for general icons
+- Simple Icons or Devicon for technology logos
+
+Use reusable components and maintain a clean folder structure.
+
+First inspect the existing project before installing dependencies or modifying files.
+
+## 2. Overall Design
+
+Create a premium dark-themed developer portfolio.
+
+Colour palette:
+- Background: #080D1A
+- Secondary background: #111827
+- Card background: #151F32
+- Primary accent: #3B82F6
+- Secondary accent: #22D3EE
+- Main text: #F8FAFC
+- Secondary text: #94A3B8
+
+Design style:
+- Modern dark developer aesthetic.
+- Blue and cyan gradient accents.
+- Subtle glowing borders.
+- Glassmorphism cards.
+- Beautiful typography.
+- Smooth transitions.
+- Subtle background particles or animated gradient effects.
+- Professional spacing and alignment.
+
+Avoid excessive animations, bright colours, and unnecessary design elements.
+
+## 3. Navigation Bar
+
+Create a sticky navigation bar with:
+
+- Home
+- About
+- Skills
+- Experience
+- Projects
+- Achievements
+- Education
+- Contact
+
+Requirements:
+- Smooth scrolling.
+- Active section highlighting.
+- Transparent/glass effect.
+- Responsive mobile hamburger menu.
+- Beautiful hover animations.
+
+## 4. Hero Section
+
+This is the most important section. Make the first impression excellent.
+
+Left side:
+
+Name: Ashish Parmar
+
+Professional headline:
+
+"Python Backend Developer & Automation Engineer"
+
+Animated text below the headline:
+- Building Scalable Backend APIs
+- Python Automation Engineer
+- REST API Development
+- Supercomputing Platform Automation
+
+Short introduction:
+
+"Python Developer experienced in backend development, REST API integration, and automation testing. Worked on enterprise HPE Cray-GX supercomputing platforms, developing API integrations and automation solutions for hardware management and firmware validation."
+
+Add two buttons:
+- Explore My Work
+- Download Resume
+
+Add social links:
+- GitHub: https://github.com/AshishP-armar
+- LinkedIn: https://www.linkedin.com/in/ashish-parmar-20b5a42bb/
+
+Right side:
+
+Create an attractive profile photo container.
+
+IMPORTANT: I will provide my actual profile picture later.
+
+For now:
+- Create a professional placeholder.
+- Use a rounded portrait frame.
+- Add a subtle blue/cyan glowing border.
+- Make it easy to replace with public/images/profile.png.
+- Do not generate or use a random person's photo.
+
+Add smooth entrance animations to both sides.
+
+## 5. About Me
+
+Heading: "About Me"
+
+Write a professional introduction based on my resume.
+
+Highlight:
+- Python backend development.
+- FastAPI and REST API development.
+- Enterprise automation.
+- HPE-HPC supercomputing platform experience.
+- Hardware monitoring and firmware validation.
+- Interest in building scalable backend applications.
+
+Use a two-column layout with a short introduction and visually attractive information cards.
+
+Do not add fake experience statistics.
+
+## 6. Technical Skills
+
+Create a visually impressive technical skills section.
+
+Divide skills into the following categories:
+
+Programming Languages:
+- Python
+
+Backend Development:
+- FastAPI
+- Flask
+- Django
+- REST APIs
+- Django-Celery
+- Pydantic
+- JWT
+
+Database & ORM:
+- MySQL
+- SQLite
+- SQLAlchemy
+
+Automation & Testing:
+- Python Automation
+- Robot Framework
+- Redfish APIs
+
+Web Technologies:
+- HTML
+- CSS
+- Bootstrap
+
+Tools & Platforms:
+- Git
+- GitHub
+- Linux
+- Visual Studio Code
+
+AI & Secondary Skills:
+- LangChain
+- LangGraph
+- OpenAI APIs
+- FAISS
+
+Design requirements:
+- Use actual technology logos wherever available.
+- Each skill should have an icon and name.
+- Use modern cards with subtle background gradients.
+- Add hover animations and glowing borders.
+- Organize skills into clear categories.
+- Make the cards responsive.
+
+Do not use fake percentage-based skill ratings.
+
+## 7. Professional Experience
+
+Create an animated vertical timeline.
+
+Use the following actual resume information:
+
+### Calsoft Private Limited
+Role: Development Engineer
+Duration: February 2025 – Present
+Location: Indore, India
+
+Responsibilities:
+- Developed RESTful APIs using Python and FastAPI to integrate backend services with the HPE-HPC dashboard.
+- Implemented API endpoints for firmware management, power operations, and hardware information retrieval.
+- Integrated Redfish APIs to retrieve system and hardware information.
+- Contributed to Python automation frameworks for firmware updates and validation across TORC, Blade Controller, sCC, pC, and sC platforms.
+- Automated hardware health checks, sensor monitoring, firmware inventory, and telemetry validation using Python and Robot Framework.
+
+### Steves AI Labs
+Role: Python Developer Intern
+Duration: December 2024 – January 2025
+Location: Indore, India
+
+Responsibilities:
+- Implemented authentication and OAuth 2.0 integration with LinkedIn using Flask.
+- Integrated LinkedIn APIs to retrieve user profile information and manage authentication tokens.
+
+### Techritzy Pvt. Ltd
+Role: Python Developer Intern
+Duration: June 2024 – October 2024
+Location: Indore, India
+
+Responsibilities:
+- Worked with Django, Flask, and Django-Celery to develop backend solutions and automate workflows.
+- Developed Slack and Telegram messaging automation using Python.
+- Implemented web scraping scripts to extract data from financial and news platforms.
+
+Make Calsoft visually prominent because it represents my main professional experience.
+
+## 8. Featured Projects
+
+Create modern project cards with attractive layouts.
+
+### Project 1: HPE-HPC – Supercomputing Platform Management
+
+Description:
+
+Contributed to an enterprise supercomputing management platform for HPE Cray-GX systems, supporting hardware monitoring and system management through a dashboard.
+
+Contributions:
+- Supported API-driven interactions for system operations.
+- Worked on hardware monitoring and firmware management.
+- Developed backend integrations and automation solutions.
+
+Technologies:
+Python, FastAPI, REST APIs, Redfish, Robot Framework, Linux.
+
+### Project 2: Park Easy
+
+Description:
+
+Developed a web application to simplify parking reservations in malls, movie theaters, and public places, providing users with an easy way to find and reserve parking spaces.
+
+Technologies:
+HTML, CSS, Python, Flask, MySQL, Bootstrap.
+
+Use attractive project cards, technology badges, and hover animations.
+
+Do not invent GitHub links or screenshots.
+
+## 9. Awards & Achievements
+
+Create an attractive achievements section with modern cards.
+
+Include:
+
+### Calsoft GenAI Hackathon 2026 – Runner-Up
+Contributed to TalentBridge, an AI-powered talent management platform. Developed backend REST APIs using FastAPI and worked on resume parsing and candidate matching.
+
+### Spot Award – Calsoft Private Limited
+Recognized for quickly adapting to the HPE-HPC project, completing assigned story points on time, and delivering quality work while contributing to the team.
+
+### Indian Army MCMM Jabalpur
+Contributed to a ticket booking system by developing FastAPI endpoints with request validation. Invited to attend the two-day Independence Day celebration at MCMM Jabalpur in August 2025.
+
+Use suitable icons and subtle animations.
+
+## 10. Education
+
+Create a modern education card or timeline.
+
+Swami Vivekanand College of Engineering
+
+Bachelor of Technology in Computer Science and Engineering
+
+October 2021 – July 2025
+
+Indore, Madhya Pradesh.
+
+## 11. Contact Section
+
+Create an attractive contact section.
+
+Include:
+
+- Location: Indore, Madhya Pradesh
+- Phone: 7879069817
+- Email: ashishparmar9817@gmail.com
+- LinkedIn: https://www.linkedin.com/in/ashish-parmar-20b5a42bb/
+- GitHub: https://github.com/AshishP-armar
+
+Use clickable links and recognizable icons.
+
+Add a Contact Me button using a mailto link.
+
+## 12. Animation Requirements
+
+Use Framer Motion for smooth animations.
+
+Implement:
+
+- Hero section entrance animations.
+- Animated text typing or text rotation.
+- Scroll-triggered reveal animations.
+- Staggered animation for skill cards.
+- Project card hover animations.
+- Timeline reveal animations.
+- Smooth scrolling.
+- Subtle gradient background movement.
+- Button hover and click effects.
+- Profile image floating animation.
+- Back-to-top button.
+
+Keep animations lightweight and professional.
+
+Respect prefers-reduced-motion accessibility settings.
+
+## 13. Additional Features
+
+Implement:
+
+- Functional resume download button.
+- Responsive mobile navigation.
+- SEO-friendly page title and description.
+- Custom favicon.
+- Proper social media links.
+- Loading and rendering optimization.
+- Accessible semantic HTML.
+
+Place my downloadable resume at:
+
+public/resume.pdf
+
+Place my future profile picture at:
+
+public/images/profile.png
+
+For now, use a placeholder for the profile image.
+
+## 14. Code Quality
+
+- Use reusable React components.
+- Keep data separate from UI components where appropriate.
+- Avoid unnecessary dependencies.
+- Use TypeScript properly.
+- Maintain consistent naming conventions.
+- Avoid unnecessary abstractions.
+- Keep the code clean and easy to understand.
+- Ensure all buttons, navigation links, and interactions work.
+
+## 15. Final Execution
+
+After completing the implementation:
+
+1. Run the development server.
+2. Check for TypeScript errors.
+3. Check for build errors.
+4. Test all navigation links and buttons.
+5. Check responsive layouts.
+6. Fix any UI issues.
+7. Verify the resume download functionality.
+
+The final website should look like a professionally designed personal portfolio for a Python Backend Developer and Automation Engineer.
+
+Prioritize visual quality, professional presentation, smooth animations, and excellent user experience.
+
+Do not stop after creating a basic layout. Complete the entire website and verify the implementation.
